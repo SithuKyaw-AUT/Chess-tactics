@@ -6,7 +6,13 @@
       "page_title": "Test A: Step 4 (Mix)",
       "fen": "2r2rk1/p4ppp/qp2p3/2n1N3/1Q2b3/4PB2/PP3PPP/K2R3R b - - 0 1",
       "side_to_move": "black",
-      "solution_san": [],
+      "solution_san": [
+        "1... Bc2",
+        "2. Rc1",
+        "2... Nb3+",
+        "3. Qxb3",
+        "3... Bxb3"
+      ],
       "hint": "",
       "explanation": ""
     },
@@ -291,7 +297,7 @@
     },
     {
       "diagram_number": 33,
-      "page_title": "Defending: Protecting: A",
+      "page_title": "Getting the guard: A",
       "fen": "1r6/5p2/2k1p3/p5N1/P1K1Pn1B/8/1Pb2P2/7R b - - 0 1",
       "side_to_move": "black",
       "solution_san": [],
@@ -306,6 +312,645 @@
       "solution_san": [],
       "hint": "",
       "explanation": ""
+    },
+    {
+      "diagram_number": 35,
+      "page_title": "Mate in three: A",
+      "fen": "1q4r1/p5pk/1p2r2p/3pNp1P/P2P4/1P4Q1/2P5/K5R1 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Qg6+",
+        "1... Rxg6",
+        "2. hxg6+",
+        "2... Kh8",
+        "3. Nf7#"
+      ],
+      "hint": "",
+      "explanation": "",
+      "variations": [
+        {
+          "label": "",
+          "san": [
+            "1. Qg6+",
+            "1... Kh8",
+            "2. Nf7#"
+          ]
+        }
+      ]
+    },
+    {
+      "diagram_number": 36,
+      "page_title": "Mate in three: A",
+      "fen": "kr6/p1Q1q3/3R1p2/1P6/8/4r1B1/1K6/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Qxb8+",
+        "1... Kxb8",
+        "2. Rd8+",
+        "2... Kb7",
+        "3. Rb8#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 37,
+      "page_title": "Mate in three: A",
+      "fen": "8/1p2Qpk1/p1p5/P2p4/1P1P1Pnp/2P3Pq/7P/6BK b - - 0 1",
+      "side_to_move": "black",
+      "solution_san": [
+        "1... Nf2+",
+        "2. Bxf2",
+        "2... Qf1+",
+        "3. Bg1",
+        "3... Qf3#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 38,
+      "page_title": "Mate in three: A",
+      "fen": "kN1Rr3/pbQ2p2/1n2p2p/4P1p1/qP6/7P/6PK/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Na6+",
+        "1... Rxd8",
+        "2. Qb8+",
+        "2... Rxb8",
+        "3. Nc7#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 39,
+      "page_title": "Mate in three: A",
+      "fen": "r6k/1p2BpRp/8/2p5/8/7P/qPP5/2KR4 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Rg8+",
+        "1... Kxg8",
+        "2. Rg1+",
+        "2... Kh8",
+        "3. Bf6#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 40,
+      "page_title": "Mate in three: A",
+      "fen": "r1b2knr/ppN2ppp/2n5/8/8/8/qPPQ1PPP/2KR1B1R w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Qd6+",
+        "1... Nge7",
+        "2. Qd8+",
+        "2... Nxd8",
+        "3. Rxd8#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 41,
+      "page_title": "Mate in three: A",
+      "fen": "5k2/pp3pb1/3p1N2/2pP1r2/2P4Q/2B5/PP2q2P/6RK w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Qh8+",
+        "1... Bxh8",
+        "2. Rg8+",
+        "2... Ke7",
+        "3. Re8#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 42,
+      "page_title": "Mate in three: A",
+      "fen": "r4r1k/4N1pp/1p1q1pb1/pPp5/3b4/RQ6/6PP/4R2K w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Qg8+",
+        "1... Rxg8",
+        "2. Nxg6+",
+        "2... hxg6",
+        "3. Rh3#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 43,
+      "page_title": "Mate in three: A",
+      "fen": "3k4/1b4q1/p2pQ3/Pp2p3/1rr1P1B1/2N5/1P5R/6K1 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Rh8+",
+        "1... Kc7",
+        "2. Rc8+",
+        "2... Bxc8",
+        "3. Qxc8#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 44,
+      "page_title": "Mate in three: A",
+      "fen": "2kr4/pp2r3/2b2Q2/6P1/4pqP1/P7/1PR1KP1N/7R b - - 0 1",
+      "side_to_move": "black",
+      "solution_san": [
+        "1... Qf3+",
+        "2. Nxf3",
+        "2... exf3+",
+        "3. Kf1",
+        "3... Rd1#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 45,
+      "page_title": "Mate in three: A",
+      "fen": "2rrk3/QR3pp1/2n1b2p/1BB5/3Pq3/8/P4PPP/6K1 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Re7+",
+        "1... Kf8",
+        "2. Re8+",
+        "2... Kxe8",
+        "3. Qe7#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 46,
+      "page_title": "Mate in three: A",
+      "fen": "r1bq2kr/ppp1b1pp/5n2/3Nn1N1/2Q1P3/8/PPP2PPP/R3K2R w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Nxf6+",
+        "1... Kf8",
+        "2. Ngxh7+",
+        "2... Rxh7",
+        "3. Qg8#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 47,
+      "page_title": "Mate in the ending: A",
+      "fen": "8/6r1/5p2/2p4k/2Pb1K2/8/4R3/3B4 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Rh2+",
+        "1... Kg6",
+        "2. Bh5+",
+        "2... Kh7",
+        "3. Bf7#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 48,
+      "page_title": "Mate in the ending: A",
+      "fen": "5Q2/8/6p1/3q2k1/6p1/1p4P1/5P2/6K1 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. f4+",
+        "1... gxf3",
+        "2. Qf4+",
+        "2... Kh5",
+        "3. Qh4#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 49,
+      "page_title": "Mate in the ending: A",
+      "fen": "8/2pQ4/1r6/1Bk5/P3pq2/8/1PK3P1/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. b4+",
+        "1... Kxb4",
+        "2. Qd4+",
+        "2... Ka5",
+        "3. Qc3#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 50,
+      "page_title": "Mate in the ending: A",
+      "fen": "2q5/8/6pp/p3Qp1k/7P/5PP1/1P5K/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. g4+",
+        "1... Kxh4",
+        "2. Qf6+",
+        "2... g5",
+        "3. Qxh6#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 51,
+      "page_title": "Mate in the ending: A",
+      "fen": "6R1/rk1N4/N1r5/8/K7/8/8/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Rb8+",
+        "1... Kxa6",
+        "2. Rb6+",
+        "2... Rxb6",
+        "3. Nc5#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 52,
+      "page_title": "Mate in the ending: A",
+      "fen": "1k2r2r/1p6/1P6/2NpPp2/3K2n1/6P1/RR5p/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Ra8+",
+        "1... Kxa8",
+        "2. Nd7",
+        "2... Nxe5",
+        "3. Ra2#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 53,
+      "page_title": "Mate in the ending: A",
+      "fen": "3N4/7p/6p1/4Bn1k/6R1/7K/6P1/2r1q3 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Rg5+",
+        "1... Kxg5",
+        "2. Nf7+",
+        "2... Kh5",
+        "3. g4#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 54,
+      "page_title": "Mate in the ending: A",
+      "fen": "8/7p/2rpn1r1/4k3/1p2p3/1P2P1P1/2P1KN2/3R1R2 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Ng4+",
+        "1... Rxg4",
+        "2. Rd5+",
+        "2... Kxd5",
+        "3. Rf5#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 55,
+      "page_title": "Mate in the ending: A",
+      "fen": "2r5/6pp/4R3/5p2/2Bn1Pk1/6P1/6KP/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. Rh6",
+        "1... gxh6",
+        "2. h3+",
+        "2... Kh5",
+        "3. Bf7#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 56,
+      "page_title": "Mate in the ending: A",
+      "fen": "b7/knPNp3/8/8/2K5/8/8/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. c8=N+",
+        "1... Ka6",
+        "2. Kb4",
+        "2... Nd6",
+        "3. Nc5#"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 57,
+      "page_title": "Breakthrough: A",
+      "fen": "8/1pp5/p7/1PP5/P2k4/8/4K3/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. c6",
+        "1... bxc6",
+        "2. bxa6"
+      ],
+      "hint": "",
+      "explanation": "",
+      "variations": [
+        {
+          "label": "",
+          "san": [
+            "1. c6",
+            "1... b6",
+            "2. bxa6"
+          ]
+        }
+      ]
+    },
+    {
+      "diagram_number": 58,
+      "page_title": "Breakthrough: A",
+      "fen": "8/p3k1pp/7P/4K1P1/8/8/8/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. g6",
+        "1... gxh6",
+        "2. gxh7"
+      ],
+      "hint": "",
+      "explanation": "",
+      "variations": [
+        {
+          "label": "",
+          "san": [
+            "1. g6",
+            "1... hxg6",
+            "2. h7"
+          ]
+        }
+      ]
+    },
+    {
+      "diagram_number": 59,
+      "page_title": "Breakthrough: A",
+      "fen": "8/7p/1pp2k2/8/P1P2K2/8/6P1/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. c5",
+        "1... bxc5",
+        "2. a5",
+        "2... c4",
+        "3. a6",
+        "3... c3",
+        "4. Ke3",
+        "4... c2",
+        "5. Kd2"
+      ],
+      "hint": "",
+      "explanation": "",
+      "variations": [
+        {
+          "label": "",
+          "san": [
+            "1. c5",
+            "1... b5",
+            "2. a5",
+            "2... b4",
+            "3. Ke3",
+            "3... b3",
+            "4. Kd2",
+            "4... b2",
+            "5. Kc2"
+          ]
+        }
+      ]
+    },
+    {
+      "diagram_number": 60,
+      "page_title": "Breakthrough: A",
+      "fen": "8/8/1p4p1/1k5p/5P1P/6P1/6K1/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. g4",
+        "1... hxg4",
+        "2. f5",
+        "2... gxf5",
+        "3. h5"
+      ],
+      "hint": "",
+      "explanation": "",
+      "variations": [
+        {
+          "label": "",
+          "san": [
+            "1. g4",
+            "1... Kc5",
+            "2. f5",
+            "2... Kd5",
+            "3. fxg6",
+            "3... Ke6",
+            "4. gxh5",
+            "4... Kf6"
+          ]
+        }
+      ]
+    },
+    {
+      "diagram_number": 61,
+      "page_title": "Breakthrough: A",
+      "fen": "8/4k1p1/8/1p5P/p1p1K3/2P5/1PP5/8 b - - 0 1",
+      "side_to_move": "black",
+      "solution_san": [
+        "1... b4",
+        "2. cxb4",
+        "2... c3",
+        "3. bxc3",
+        "3... a3"
+      ],
+      "hint": "",
+      "explanation": "",
+      "variations": [
+        {
+          "label": "",
+          "san": [
+            "1... b4",
+            "2. cxb4",
+            "2... c3",
+            "3. b3",
+            "3... a3"
+          ]
+        },
+        {
+          "label": "",
+          "san": [
+            "1... b4",
+            "2. Kd4",
+            "2... a3"
+          ]
+        }
+      ]
+    },
+    {
+      "diagram_number": 62,
+      "page_title": "Breakthrough: A",
+      "fen": "8/6pp/8/4kPPP/8/1K6/8/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. f6",
+        "1... gxf6",
+        "2. g6",
+        "2... hxg6",
+        "3. h6"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 63,
+      "page_title": "Breakthrough: A",
+      "fen": "8/1pp5/p7/P1P5/1P4k1/2P3p1/8/5K2 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. c4",
+        "1... c6",
+        "2. b5",
+        "2... axb5",
+        "3. cxb5",
+        "3... Kf3",
+        "4. bxc6",
+        "4... bxc6",
+        "5. a6"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 64,
+      "page_title": "Breakthrough: A",
+      "fen": "8/p6p/Pp3k2/1Pp5/2Pp4/1P1K4/8/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. b4",
+        "1... cxb4",
+        "2. c5",
+        "2... bxc5",
+        "3. b6",
+        "3... axb6",
+        "4. a7"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 65,
+      "page_title": "Breakthrough: A",
+      "fen": "8/p6p/8/PPpk4/4p1P1/4K3/8/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. a6",
+        "1... c4",
+        "2. b6",
+        "2... axb6",
+        "3. a7"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 66,
+      "page_title": "Breakthrough: A",
+      "fen": "6k1/7p/6pK/1p6/1P4P1/2P5/8/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. g5",
+        "1... Kh8",
+        "2. c4",
+        "2... bxc4",
+        "3. b5",
+        "3... c3",
+        "4. b6",
+        "4... c2",
+        "5. b7",
+        "5... c1=Q",
+        "6. b8=Q+"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 67,
+      "page_title": "Breakthrough: A",
+      "fen": "8/5p2/p2P1kp1/8/K4P1P/8/8/8 w - - 0 1",
+      "side_to_move": "white",
+      "solution_san": [
+        "1. f5",
+        "1... gxf5",
+        "2. h5",
+        "2... f4",
+        "3. h6",
+        "3... f3",
+        "4. h7",
+        "4... Kg7",
+        "5. d7",
+        "5... f2",
+        "6. h8=Q+",
+        "6... Kxh8",
+        "7. d8=Q+",
+        "7... Kg7",
+        "8. Qd4+",
+        "8... Kg6",
+        "9. Qxf2"
+      ],
+      "hint": "",
+      "explanation": ""
+    },
+    {
+      "diagram_number": 68,
+      "page_title": "Breakthrough: A",
+      "fen": "8/p6p/7p/1p5P/PP6/8/K1k5/8 b - - 0 1",
+      "side_to_move": "black",
+      "solution_san": [
+        "1... a5",
+        "2. bxa5",
+        "2... b4",
+        "3. a6",
+        "3... b3+",
+        "4. Ka3",
+        "4... b2",
+        "5. a7",
+        "5... b1=Q",
+        "6. a8=Q",
+        "6... Qb3#"
+      ],
+      "hint": "",
+      "explanation": "",
+      "variations": [
+        {
+          "label": "",
+          "san": [
+            "1... a5",
+            "2. axb5",
+            "2... axb4",
+            "3. b6",
+            "3... b3+",
+            "4. Ka3",
+            "4... b2",
+            "5. b7",
+            "5... b1=Q",
+            "6. Ka4",
+            "6... Kc3"
+          ]
+        }
+      ]
     }
   ]
 }
